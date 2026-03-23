@@ -25,34 +25,9 @@ export const projectDetails = {
           "Would add comprehensive integration tests from the start rather than retrofitting them later. Would also consider event sourcing for the workout history to enable better analytics and undo functionality. The current date-time handling could be improved with better timezone support.",
       },
     },
-    "coupon-controller": {
-      title: "Coupon Controller",
-      videoUrl: "https://www.w3schools.com/html/mov_bbb.mp4",
-      techStack: {
-        label: "01 / TECH STACK",
-        technologies: ["Python 3.10", "SQL Server", "PyInstaller", "Tkinter", "Pandas", "ODBC"],
-        description:
-          "A desktop application built with Python and Tkinter for the GUI. Uses pyodbc for SQL Server connectivity and Pandas for batch data processing. Packaged with PyInstaller to create a standalone Windows executable that runs without requiring Python installation.",
-      },
-      keyDecisions: {
-        label: "02 / KEY DESIGN DECISIONS",
-        content:
-          "Opted for Tkinter over heavier frameworks like PyQt for faster startup times and simpler deployment. Implemented a queue-based processing system for batch coupon validation to handle large datasets without freezing the UI. Used threading to keep the interface responsive during database operations.",
-      },
-      challenges: {
-        label: "03 / CHALLENGES & SOLUTIONS",
-        content:
-          "The biggest challenge was handling SQL Server connection pooling in a desktop environment where connections might be intermittent. Implemented automatic reconnection logic with exponential backoff. Another issue was PyInstaller bundling—resolved dependency issues by carefully managing the spec file and hidden imports.",
-      },
-      whatDifferent: {
-        label: "04 / WHAT I'D DO DIFFERENTLY",
-        content:
-          "Would consider building a web-based solution instead for easier updates and multi-user access. The desktop approach made sense at the time for offline capability, but modern PWAs could achieve the same goal. Would also add more comprehensive logging for debugging field issues.",
-      },
-    },
     "portfolio": {
       title: "Personal Portfolio",
-      videoUrl: "https://www.w3schools.com/html/mov_bbb.mp4",
+      videoUrl: "",
       techStack: {
         label: "01 / TECH STACK",
         technologies: ["Next.js", "TypeScript", "React", "Tailwind", "Framer Motion", "Vercel"],
@@ -102,34 +77,9 @@ export const projectDetails = {
           "Agregaría tests de integración comprehensivos desde el inicio en lugar de adaptarlos después. También consideraría event sourcing para el historial de entrenamientos para habilitar mejores análisis y funcionalidad de deshacer. El manejo actual de fecha-hora podría mejorarse con mejor soporte de zonas horarias.",
       },
     },
-    "coupon-controller": {
-      title: "Controlador de Cupones",
-      videoUrl: "https://www.w3schools.com/html/mov_bbb.mp4",
-      techStack: {
-        label: "01 / STACK TECNOLÓGICO",
-        technologies: ["Python 3.10", "SQL Server", "PyInstaller", "Tkinter", "Pandas", "ODBC"],
-        description:
-          "Una aplicación de escritorio construida con Python y Tkinter para la interfaz gráfica. Usa pyodbc para conectividad con SQL Server y Pandas para procesamiento de datos en lotes. Empaquetada con PyInstaller para crear un ejecutable independiente de Windows que corre sin requerir instalación de Python.",
-      },
-      keyDecisions: {
-        label: "02 / DECISIONES DE DISEÑO CLAVE",
-        content:
-          "Opté por Tkinter sobre frameworks más pesados como PyQt para tiempos de inicio más rápidos y deployment más simple. Implementé un sistema de procesamiento basado en colas para validación de cupones en lote para manejar grandes conjuntos de datos sin congelar la UI. Usé threading para mantener la interfaz responsiva durante operaciones de base de datos.",
-      },
-      challenges: {
-        label: "03 / DESAFÍOS Y SOLUCIONES",
-        content:
-          "El mayor desafío fue manejar el pooling de conexiones SQL Server en un entorno de escritorio donde las conexiones pueden ser intermitentes. Implementé lógica de reconexión automática con backoff exponencial. Otro problema fue el bundling de PyInstaller—resolví problemas de dependencias manejando cuidadosamente el archivo spec y los imports ocultos.",
-      },
-      whatDifferent: {
-        label: "04 / QUÉ HARÍA DIFERENTE",
-        content:
-          "Consideraría construir una solución web en su lugar para actualizaciones más fáciles y acceso multi-usuario. El enfoque de escritorio tenía sentido en ese momento por la capacidad offline, pero las PWAs modernas podrían lograr el mismo objetivo. También agregaría logging más comprehensivo para debugging de problemas en campo.",
-      },
-    },
     "portfolio": {
       title: "Portfolio Personal",
-      videoUrl: "https://www.w3schools.com/html/mov_bbb.mp4",
+      videoUrl: "",
       techStack: {
         label: "01 / STACK TECNOLÓGICO",
         technologies: ["Next.js", "TypeScript", "React", "Tailwind", "Framer Motion", "Vercel"],
@@ -155,4 +105,4 @@ export const projectDetails = {
   },
 }
 
-export type ProjectSlug = "fitness-app" | "coupon-controller" | "portfolio"
+export type ProjectSlug = "fitness-app" | "portfolio"
