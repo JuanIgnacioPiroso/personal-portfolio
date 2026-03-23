@@ -115,7 +115,7 @@ export const translations = {
             "Framer Motion",
             "Vercel",
           ],
-          github: "https://github.com",
+          github: "https://github.com/JuanIgnacioPiroso/personal-portfolio",
           live: null,
         },
         {
@@ -154,6 +154,7 @@ export const translations = {
       keyDecisions: "02 / KEY DESIGN DECISIONS",
       challenges: "03 / CHALLENGES & SOLUTIONS",
       whatDifferent: "04 / WHAT I'D DO DIFFERENTLY",
+      comingVideo: "Video coming soon",
     },
     footer: {
       copyright: "© 2026 Juan Rodríguez",
@@ -278,7 +279,7 @@ export const translations = {
             "Framer Motion",
             "Vercel",
           ],
-          github: "https://github.com/JuanIgnacioPiroso/spring-security",
+          github: "https://github.com/JuanIgnacioPiroso/personal-portfolio",
           live: null,
         },
         {
@@ -318,6 +319,7 @@ export const translations = {
       keyDecisions: "02 / DECISIONES DE DISEÑO CLAVE",
       challenges: "03 / DESAFÍOS Y SOLUCIONES",
       whatDifferent: "04 / QUÉ HARÍA DIFERENTE",
+      comingVideo: "Video próximamente",
     },
     footer: {
       copyright: "© 2026 Juan Ignacio Piroso",
