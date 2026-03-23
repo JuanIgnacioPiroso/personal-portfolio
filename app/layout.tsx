@@ -18,8 +18,8 @@ const dmSerifDisplay = DM_Serif_Display({
 })
 
 export const metadata: Metadata = {
-  title: 'Juan Piroso — Information Systems Engineer',
-  description: 'Backend Developer specializing in Java, Spring Boot, and clean architecture. Building robust POS systems and scalable backend solutions.',
+  title: 'Juan Piroso — Functional Analyst',
+  description: 'Focused on backend development with Java and building scalable solutions.',
   generator: 'v0.app',
   icons: {
     icon: [
