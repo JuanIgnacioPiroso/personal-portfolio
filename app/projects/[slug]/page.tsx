@@ -22,13 +22,14 @@ import {
 function ProjectDetailContent({ slug }: { slug: string }) {
   const { t, language } = useLanguage();
 
-  const validSlugs: ProjectSlug[] = ["fitness-app", "coupon-controller", "portfolio"];
+  const validSlugs: ProjectSlug[] = ["fitness-app", "portfolio"];
   if (!validSlugs.includes(slug as ProjectSlug)) {
     notFound();
   }
 
   const details = projectDetails[language][slug as ProjectSlug];
   const labels = t.projectDetail;
+  const hasVideo = Boolean(details.videoUrl?.trim());
 
   return (
     <>
@@ -72,14 +73,22 @@ function ProjectDetailContent({ slug }: { slug: string }) {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="mb-20 overflow-hidden rounded-xl border-2 border-accent"
           >
-            <video
-              controls
-              className="w-full aspect-video bg-secondary"
-              poster=""
-            >
-              <source src={details.videoUrl} type="video/mp4" />
-              Your browser does not support the video tag.
-            </video>
+            {hasVideo ? (
+              <video
+                controls
+                className="w-full aspect-video bg-secondary"
+                poster=""
+              >
+                <source src={details.videoUrl} type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            ) : (
+              <div className="flex aspect-video items-center justify-center bg-secondary px-6 text-center">
+                <p className="text-sm uppercase tracking-widest text-muted-foreground">
+                  {labels.comingVideo}
+                </p>
+              </div>
+            )}
           </motion.div>
 
           {/* Architecture Decisions */}
@@ -104,7 +113,7 @@ function ProjectDetailContent({ slug }: { slug: string }) {
                 {details.techStack.label}
               </h3>
               <div className="flex flex-wrap gap-3 mb-4">
-                {details.techStack.technologies.map((tech) => (
+                {details.techStack.technologies.map((tech: string) => (
                   <TechIconBadge
                     key={tech}
                     tech={tech}
