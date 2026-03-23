@@ -1,0 +1,332 @@
+export const translations = {
+  en: {
+    nav: {
+      about: "01 About me",
+      work: "02 Work",
+      education: "03 Education",
+      projects: "04 Projects",
+    },
+    hero: {
+      sectionLabel: "01 — About Me",
+      role: "Systems Engineering Student\nFunctional Analyst",
+      bio: "Functional Analyst at Cencosud Argentina, working on point-of-sale systems. Focused on backend development with Java and building scalable solutions. I develop personal projects applying clean architecture and full stack technologies, with an interest in software engineering and machine learning.",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+    },
+    work: {
+      sectionLabel: "02 — Work Experience",
+      history: [
+        {
+          company: "Cencosud Argentina S.A",
+          role: "Functional Analyst — POS Team",
+          period: "2022 — Present",
+          description: [
+            "Analyzed and resolved complex incidents in point-of-sale (POS) systems, identifying root causes and delivering long-term solutions",
+            "Developed Python and Bash scripts for process automation, monitoring, and pre/post-deployment validations",
+            "Integrated and supported payment methods (including MercadoPago) within the checkout flow",
+            "Optimized SQL Server queries for efficient high-volume transaction processing",
+            "Built reports and dashboards in Power BI for operational analysis and decision-making",
+            "Managed Linux environments and executed deployment and production support tasks",
+            "Performed automated bulk validations to ensure operational stability after deployments",
+            "Provided Level 3 technical support, handling critical production incidents",
+            "Managed and analyzed data using advanced Excel for operational support and validations",
+            "Worked within Agile methodologies (Scrum), collaborating with cross-functional teams",
+          ],
+          technologies: [
+            "Python",
+            "Excel",
+            "SQL Server",
+            "Linux",
+            "Java",
+            "MercadoPago API",
+            "Golang",
+            "Oracle SQL",
+          ],
+        },
+        {
+          company: "Freelance",
+          role: "Full Stack Software Developer",
+          period: "2020 — 2022",
+          description: [
+            "Developed end-to-end web and mobile applications, covering both frontend and backend",
+            "Implemented automation processes for deployments and continuous integration workflows",
+            "Designed and executed use cases and functional tests to ensure production quality",
+            "Built e-commerce platforms using WordPress, tailored to local business needs",
+            "Created automation tools and scripts for data processing and analysis",
+          ],
+          technologies: [
+            "Java",
+            "PostgreSQL",
+            "Spring Boot",
+            "Golang",
+            "Next.js",
+            "React Native",
+            "Docker",
+            "AWS",
+            "Tailwind CSS",
+            "JUnit",
+            "Mockito",
+            "Postman",
+            "WordPress",
+          ],
+        },
+      ],
+    },
+    education: {
+      sectionLabel: "03 — Education",
+      relevantCoursework: "Relevant Coursework",
+      entries: [
+        {
+          institution: "Universidad Tecnológica Nacional",
+          degree: "Information Systems Engineering",
+          period: "2018 — Present",
+          coursework: [
+            "Operating Systems",
+            "Discrete Mathematics",
+            "Information Systems Design",
+            "Databases",
+            "Algorithms and Data Structures",
+            "Systems Analysis",
+          ],
+        },
+      ],
+    },
+    stack: {
+      sectionLabel: "Technologies",
+      description:
+        "Core languages, frameworks and services I use regularly to build backend systems and modern web interfaces.",
+    },
+    projects: {
+      sectionLabel: "04 — Projects",
+      github: "GitHub",
+      live: "Live",
+      viewDetails: "View Details",
+      list: [
+        {
+          slug: "portfolio",
+          name: "Personal Portfolio",
+          description:
+            "Personal web portfolio built with Next.js and TypeScript, focused on performance, smooth UI animations, language/theme switching, and clean component architecture.",
+          technologies: [
+            "Next.js",
+            "TypeScript",
+            "React",
+            "Tailwind",
+            "Framer Motion",
+            "Vercel",
+          ],
+          github: "https://github.com",
+          live: null,
+        },
+        {
+          slug: "fitness-app",
+          name: "Fitness App - Coming Soon",
+          description:
+            "RESTful API for a fitness tracking application with user authentication, workout logging, and progress analytics. Implemented JWT-based auth and PostgreSQL for data persistence.",
+          technologies: [
+            "Spring Boot",
+            "Java",
+            "JWT",
+            "PostgreSQL",
+            "REST API",
+          ],
+          github: "https://github.com",
+          live: null,
+          comingSoon: true,
+        },
+
+        {
+          slug: "coming-soon",
+          name: "Coming Soon",
+          description:
+            "Currently working on a new project exploring microservices architecture and event-driven design. More details to be announced.",
+          technologies: ["Kafka", "Docker", "Kubernetes", "Spring Cloud"],
+          github: null,
+          live: null,
+          comingSoon: true,
+        },
+      ],
+    },
+    projectDetail: {
+      back: "← Back",
+      architecture: "Architecture Decisions",
+      techStack: "01 / TECH STACK",
+      keyDecisions: "02 / KEY DESIGN DECISIONS",
+      challenges: "03 / CHALLENGES & SOLUTIONS",
+      whatDifferent: "04 / WHAT I'D DO DIFFERENTLY",
+    },
+    footer: {
+      copyright: "© 2026 Juan Rodríguez",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+      email: "Email",
+    },
+  },
+  es: {
+    nav: {
+      about: "01 Sobre mi",
+      work: "02 Trabajo",
+      education: "03 Educación",
+      projects: "04 Proyectos",
+    },
+    hero: {
+      sectionLabel: "01 — Sobre mí",
+      role: "Estudiante de Ingeniería en Sistemas\nAnalista Funcional",
+      bio: "Analista Funcional en Cencosud Argentina, trabajando en sistemas de punto de venta. Enfocado en backend con Java y en la construcción de soluciones escalables. Desarrollo proyectos propios aplicando arquitectura limpia y tecnologías full stack, con interés en software engineering y machine learning.",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+    },
+    work: {
+      sectionLabel: "02 — Experiencia Laboral",
+      history: [
+        {
+          company: "Cencosud Argentina S.A",
+          role: "Analista Funcional — Equipo POS",
+          period: "2022 — Presente",
+          description: [
+            "Análisis y resolución de incidentes complejos en sistemas de punto de venta (POS), identificando causas raíz y proponiendo soluciones definitivas",
+            "Desarrollo de scripts en Python y Bash para automatización de procesos, monitoreo y validaciones pre y post implementación",
+            "Integración y soporte de medios de pago (incluyendo MercadoPago) dentro del flujo de checkout",
+            "Optimización de consultas en SQL Server para el procesamiento eficiente de transacciones de alto volumen",
+            "Generación de reportes y dashboards en Power BI para análisis operativo y toma de decisiones",
+            "Administración de entornos Linux y ejecución de tareas de despliegue y soporte productivo",
+            "Ejecución de controles masivos automatizados para garantizar la estabilidad operativa tras implementaciones",
+            "Soporte técnico de nivel 3, trabajando sobre incidentes críticos en producción",
+            "Gestión y análisis de datos utilizando Excel avanzado para soporte operativo y validaciones",
+            "Trabajo bajo metodologías ágiles (Scrum), colaborando con equipos multidisciplinarios",
+          ],
+          technologies: [
+            "Python",
+            "Excel",
+            "SQL Server",
+            "Linux",
+            "Java",
+            "MercadoPago API",
+            "Golang",
+            "Oracle SQL",
+          ],
+        },
+        {
+          company: "Freelance",
+          role: "Desarrollador de Software Fullstack",
+          period: "2020 — 2022",
+          description: [
+            "Desarrollo de aplicaciones web y móviles end-to-end, abarcando tanto frontend como backend",
+            "Implementación de procesos de automatización para deployments y flujos de integración continua",
+            "Diseño y ejecución de casos de uso y pruebas funcionales para garantizar la calidad en producción",
+            "Desarrollo de plataformas e-commerce utilizando WordPress, adaptadas a necesidades de negocios locales",
+            "Creación de herramientas de automatización y scripts para procesamiento y análisis de datos",
+          ],
+          technologies: [
+            "Java",
+            "PostgreSQL",
+            "Spring Boot",
+            "Golang",
+            "Next.js",
+            "React Native",
+            "Docker",
+            "Aws",
+            "Tailwindcss",
+            "Junit",
+            "Mockito",
+            "Postman",
+            "Wordpress",
+          ],
+        },
+      ],
+    },
+    education: {
+      sectionLabel: "03 — Educación",
+      relevantCoursework: "Materias Relevantes",
+      entries: [
+        {
+          institution: "Universidad Tecnológica Nacional",
+          degree: "Ingeniería en Sistemas de Información",
+          period: "2018 — Presente",
+          coursework: [
+            "Sistemas Operativos",
+            "Matemática Discreta",
+            "Diseño de Sistemas de Informacion",
+            "Bases de Datos",
+            "Algoritmos y Estructuras de Datos",
+            "Análisis de Sistemas",
+          ],
+        },
+      ],
+    },
+    stack: {
+      sectionLabel: "Tecnologías",
+      description:
+        "Lenguajes, frameworks y servicios principales que uso de forma recurrente para construir sistemas backend e interfaces web modernas.",
+    },
+    projects: {
+      sectionLabel: "04 — Proyectos",
+      github: "GitHub",
+      live: "Demo",
+      viewDetails: "Ver Detalles",
+      list: [
+        {
+          slug: "portfolio",
+          name: "Portfolio Personal",
+          description:
+            "Portfolio web personal desarrollado con Next.js y TypeScript, enfocado en rendimiento, animaciones fluidas de interfaz, cambio de idioma/tema y arquitectura de componentes limpia.",
+          technologies: [
+            "Next.js",
+            "TypeScript",
+            "React",
+            "Tailwind",
+            "Framer Motion",
+            "Vercel",
+          ],
+          github: "https://github.com/JuanIgnacioPiroso/spring-security",
+          live: null,
+        },
+        {
+          slug: "fitness-app",
+          name: "Fitness App - Proximamente",
+          description:
+            "API RESTful para una aplicación de seguimiento fitness con autenticación de usuarios, registro de entrenamientos y análisis de progreso. Implementé autenticación basada en JWT y PostgreSQL para persistencia de datos.",
+          technologies: [
+            "Spring Boot",
+            "Java",
+            "JWT",
+            "PostgreSQL",
+            "REST API",
+            "Docker",
+          ],
+          github: "https://github.com",
+          live: null,
+          comingSoon: true,
+        },
+
+        {
+          slug: "coming-soon",
+          name: "Próximamente",
+          description:
+            "Actualmente trabajando en un nuevo proyecto explorando arquitectura de microservicios y diseño orientado a eventos. Más detalles próximamente.",
+          technologies: ["Kafka", "Docker", "Kubernetes", "Spring Cloud"],
+          github: null,
+          live: null,
+          comingSoon: true,
+        },
+      ],
+    },
+    projectDetail: {
+      back: "← Volver",
+      architecture: "Decisiones de Arquitectura",
+      techStack: "01 / STACK TECNOLÓGICO",
+      keyDecisions: "02 / DECISIONES DE DISEÑO CLAVE",
+      challenges: "03 / DESAFÍOS Y SOLUCIONES",
+      whatDifferent: "04 / QUÉ HARÍA DIFERENTE",
+    },
+    footer: {
+      copyright: "© 2026 Juan Ignacio Piroso",
+      github: "GitHub",
+      linkedin: "LinkedIn",
+      email: "Correo",
+    },
+  },
+};
+
+export type Language = "en" | "es";
+export type Translations = typeof translations.en;
